@@ -11,7 +11,7 @@ you. No dependencies.
 
 ```toml
 [dependencies]
-"github.com/martian56/raven-color" = "v0.10.0"
+"github.com/martian56/raven-color" = "v0.11.0"
 ```
 
 ## Usage
